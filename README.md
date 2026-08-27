@@ -1,4 +1,6 @@
 # ract-demo
+![Image](/images/image.png)
+
 This is a demo of ract. There is currently no audio.
 
 ## Features Demonstrated
