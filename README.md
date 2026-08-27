@@ -1,6 +1,16 @@
 # ract-demo
 This is a demo of ract. There is currently no audio.
 
+## Features Demonstrated
+- Raycasting
+- Vertical axis
+- Semitiles
+- Floor rendering
+- Pathfinding
+- Animations
+- Weapons / shooting
+- Smooth movement
+
 ## Usage
 To run this demo, do the following:
 1. Clone this repository with the `--recurse-submodules` command-line flag
